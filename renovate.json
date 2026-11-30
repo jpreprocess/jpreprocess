@@ -7,7 +7,7 @@
     {
       "matchPackageNames": [
         "lindera",
-        "lindera-dictionary"
+        "lindera-*"
       ],
       "groupName": "lindera"
     },
